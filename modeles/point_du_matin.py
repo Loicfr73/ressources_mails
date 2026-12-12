@@ -126,9 +126,9 @@ def construire(d, p):
     # 2. Cartes
     c = d["cartes"]
     charge = c["charge"]["min"]
-    trop = charge > 390
-    pct = 100 if trop else max(2, min(100, round(charge / 390 * 100)))
-    det_charge = f"dépasse de {hmin(charge - 390)}" if trop else "sur 6 h 30 max"
+    trop = charge > 480
+    pct = 100 if trop else max(2, min(100, round(charge / 480 * 100)))
+    det_charge = f"dépasse de {hmin(charge - 480)}" if trop else "sur 8 h max"
     suivis = c["suivis"]
     h.append(f'<table {T} width="100%" cellspacing="6" style="border-collapse:separate;margin:0 0 6px"><tr>'
              + carte(p, "calendrier", "RENDEZ-VOUS", c["rdv"]["n"], SAPIN, e(c["rdv"]["detail"]),
